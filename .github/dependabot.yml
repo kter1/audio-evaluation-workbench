@@ -2,6 +2,10 @@ version: 2
 updates:
   - package-ecosystem: pip
     directory: /
+    # Includes requirements.lock, which Dependabot cannot read; that stops every
+    # Python update. Update the lock by hand.
+    exclude-paths:
+      - requirements-dev.txt
     schedule:
       interval: weekly
     cooldown:
