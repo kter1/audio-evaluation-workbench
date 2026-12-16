@@ -4,6 +4,7 @@ on:
     branches: [main, feature/signaltrace-studio]
   pull_request:
     paths:
+      - ".github/workflows/ci.yml"
       - "signaltrace_server.py"
       - "lab/**"
       - "studio/**"
