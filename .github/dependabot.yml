@@ -8,11 +8,9 @@ updates:
       - requirements-dev.txt
     schedule:
       interval: weekly
-    cooldown:
-      default-days: 7
-    groups:
-      python-minor-and-patch:
-        update-types: [minor, patch]
+    # Published detector results depend on these pins, so routine version
+    # updates are off. This limit does not apply to security updates.
+    open-pull-requests-limit: 0
 
   - package-ecosystem: github-actions
     directory: /
